@@ -173,6 +173,7 @@ npm run dev
 
 Satyanarayana Sidda
 GitHub: https://github.com/Satyanarayana-Sidda
+
 LinkedIn: https://linkedin.com/in/satya-sidda
 
 ---
